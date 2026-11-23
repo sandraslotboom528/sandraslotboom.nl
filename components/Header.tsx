@@ -22,7 +22,7 @@ const navLinks: NavLink[] = [
   },
   { href: '/opleiding-5-elementen-acupressuur', label: 'Acupressuuropleiding' },
   { href: '/one-day-retreat', label: 'One Day Retreat' },
-  { href: '/digitale-adventskalender', label: 'Adventskalender' },
+  { href: '/gratis-masterclass-pijn', label: 'Gratis masterclass' },
   { href: '/gratis-e-book-acupressuur', label: 'Gratis e-book' },
   { href: '/blog',          label: 'Blog'         },
   { href: '/over-mij',      label: 'Over mij'     },
