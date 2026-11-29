@@ -3116,6 +3116,83 @@ export const blogPosts: BlogPost[] = [
       { cta: 'Ontdek de 5 Elementen acupressuuropleiding →', href: '/training-5-elementen-acupressuur' },
     ],
   },
+  {
+    slug: 'neus-poortwachter-adem',
+    titel: 'Waarom je neus de poortwachter van je adem is',
+    datum: '2026-11-29',
+    samenvatting: 'De Long opent zich in de neus. Over waarom de weg die je adem neemt ertoe doet, hoe neusademhaling je Qi en je beschermende laag voedt, en een eenvoudige oefening en acupressuurpunt om terug te keren naar een rustige adem.',
+    foto: '/fotos/blog-neus-long.jpg',
+    inhoud: [
+      { tekst: 'Adem in. Merk je waar die adem binnenkomt?' },
+      { tekst: 'Voor veel vrouwen die de hele dag \'aan\' staan, gaat ademen ongemerkt via de mond. Snel, hoog in de borst, net genoeg om door te gaan. Het lichaam doet wat nodig is, maar er komt geen rust. In de Chinese geneeskunde is dat geen klein detail. De weg die je adem neemt, zegt iets over hoe jouw Qi stroomt, hoe goed je beschermd bent en hoe diep je kunt landen in je eigen lichaam.' },
+      { tekst: 'In deze blog neem ik je mee in de vraag waarom de neus in de Chinese geneeskunde zo\'n bijzondere plek heeft, en hoe je met een eenvoudige oefening en één acupressuurpunt weer kunt terugkeren naar een rustige, volle ademhaling.' },
+
+      { kop: 'De neus is de poort van de Long' },
+      { tekst: 'In de Chinese geneeskunde heeft elk orgaan een \'opening\' naar buiten: een zintuig waarlangs het in contact staat met de wereld. Voor de Lever zijn dat de ogen, voor het Hart de tong, voor de Nier de oren. De Long opent zich in de neus.' },
+      { tekst: 'Dat betekent dat de neus niet zomaar een doorgang is. Hij hoort bij het Longsysteem. Wat er met de neus gebeurt, gebeurt ook met de Long, en andersom. Een verstopte neus, een droge neus, een verminderd reukvermogen: in de Chinese geneeskunde kijk je dan altijd ook naar de Long.' },
+      { tekst: 'De Long horen bij het element Metaal. Metaal staat voor ordening, helderheid, grenzen en loslaten. Het is het element van de herfst, van de tijd waarin de natuur terugtrekt en alleen het wezenlijke overhoudt. Elke uitademing is in die zin een kleine oefening in loslaten, en elke inademing een ontvangen van wat nieuw is.' },
+
+      { kop: 'Het tere orgaan' },
+      { tekst: 'De Long wordt in de klassieke teksten het \'tere orgaan\' genoemd. Ze liggen het hoogst van alle organen, als een dak boven de andere, en ze staan als enige orgaan rechtstreeks in contact met de buitenlucht. Daardoor zijn ze gevoelig voor kou, droogte, wind en alles wat de lucht met zich meedraagt.' },
+      { tekst: 'Hier wordt de rol van de neus duidelijk. Wanneer je door je neus ademt, wordt de lucht verwarmd, bevochtigd en gezuiverd voordat ze de Long bereikt. De neus is een zorgzame poortwachter. Hij zorgt dat het tere orgaan krijgt wat het verdraagt.' },
+      { tekst: 'Ademen door de mond slaat die poortwachter over. Koude, droge lucht komt dan direct binnen. Op korte termijn merk je daar weinig van, maar op den duur vraagt het meer van de Long dan nodig is.' },
+
+      { kop: 'Qi uit de lucht' },
+      { tekst: 'In de Chinese geneeskunde halen we Qi uit twee bronnen: uit ons voedsel en uit de lucht. De Milt haalt het zuivere uit wat we eten en stuurt dat omhoog naar de borst. Daar ontmoet het de heldere Qi die de Long uit de lucht opnemen. Samen vormen ze de borst-Qi, die zich verzamelt rond het midden van je borstbeen.' },
+      { tekst: 'Deze borst-Qi ondersteunt twee dingen die heel dicht bij elkaar liggen: de ademhaling en de hartslag. Ze geeft kracht aan je stem en warmte aan je bloedsomloop. Wanneer de adem oppervlakkig en gehaast is, wordt er minder heldere Qi opgenomen. Je kunt dat merken als een gevoel van leegte in de borst, een zachte of vermoeide stem, of het gevoel dat je nooit helemaal kunt doorademen.' },
+      { tekst: 'Een rustige neusademhaling vertraagt de adem vanzelf. De doorgang is smaller dan die van de mond, waardoor je adem langer en vollediger wordt. Zo krijgt het lichaam de tijd om echt te ontvangen.' },
+
+      { kop: 'Je beschermende laag' },
+      { tekst: 'De Long verspreidt ook de afweer-Qi: de beschermende energie die net onder je huid stroomt en je behoedt voor invloeden van buitenaf, zoals kou en wind. Je kunt het zien als een onzichtbare mantel om je heen.' },
+      { tekst: 'Die mantel heeft een sterke basis nodig. Wanneer de Long goed gevoed wordt door een rustige, verwarmde adem, kunnen ze die beschermende laag goed naar de oppervlakte brengen. Bij een snelle, hoge mondademhaling raakt die bescherming eerder uitgeput. Veel vrouwen herkennen het: in drukke periodes vaker verkouden, sneller koud, dunner van huid, in letterlijke en figuurlijke zin.' },
+
+      { kop: 'Van de Long naar de Nier: ademen tot in je buik' },
+      { tekst: 'Een van de mooiste verbindingen in de Chinese geneeskunde is die tussen de Long en de Nier. De Long stuurt de adem naar beneden, en de Nier \'grijpt\' de Qi vast en houdt haar in de onderbuik. Je zou kunnen zeggen: de Long brengt, de Nier ontvangt.' },
+      { tekst: 'Wanneer deze samenwerking goed loopt, voelt je adem diep. Hij daalt tot onder je navel, tot in het gebied dat in de Chinese traditie het centrum van je levenskracht is. Je voelt je gedragen en gegrond.' },
+      { tekst: 'Wanneer de Nier de Qi niet goed kan vasthouden, of wanneer de adem nooit verder komt dan de borst, blijft alles hoog zitten. De adem stijgt, en de energie stijgt mee: naar de schouders, de nek, het hoofd. Dit is precies wat veel vrouwen ervaren als een vol hoofd. Er is te veel boven en te weinig beneden.' },
+      { tekst: 'Neusademhaling helpt de adem naar beneden te brengen. Probeer het maar eens: een langzame inademing door de neus nodigt je buik uit om mee te bewegen, terwijl een snelle hap lucht door de mond vooral je borst en schouders laat optillen.' },
+
+      { kop: 'Verdriet, loslaten en de lichamelijke ziel' },
+      { tekst: 'In de Long huist volgens de Chinese geneeskunde de Po, vaak vertaald als de lichamelijke ziel. De Po is het deel van ons dat verbonden is met het lichaam, met de zintuigen, met het hier en nu. Het is ook het deel dat voelt: aanraking, huid, ademhaling.' },
+      { tekst: 'De emotie die bij de Long hoort, is verdriet. Niet als iets wat verkeerd is, maar als een natuurlijke beweging van loslaten. Wanneer verdriet niet gevoeld mag worden, of wanneer er geen ruimte is om iets af te sluiten, kan de adem stokken. We houden onze adem in, ademen hoog en kort, alsof we ons schrap zetten.' },
+      { tekst: 'Een zachte, langzame adem door de neus is dan een uitnodiging aan de Po om weer in het lichaam te wonen. Om te voelen in plaats van te denken. Om los te laten wat losgelaten mag worden.' },
+
+      { kop: 'Wanneer de adem uit balans is' },
+      { tekst: 'Vanuit de Chinese geneeskunde kun je bij een langdurig hoge of mondademhaling onder andere letten op:' },
+      { lijst: [
+        'een gevoel van benauwdheid of leegte in de borst',
+        'vaak verkouden zijn of snel kouwelijk',
+        'een droge mond, keel of huid',
+        'een zachte stem of snel moe worden van praten',
+        'een vol, druk hoofd en gespannen schouders',
+        'moeite met inslapen of onrustig slapen',
+        'het gevoel dat je nooit helemaal tot rust komt',
+      ] },
+      { tekst: 'Dit zijn geen diagnoses, maar signalen die je kunnen helpen luisteren naar je lichaam. Heb je last van een neus die langdurig verstopt is, of benauwdheidsklachten, laat dit dan altijd onderzoeken door je huisarts.' },
+
+      { kop: 'Een oefening om terug te keren naar je neus' },
+      { tekst: 'Deze oefening kun je overal doen: in bed, aan je bureau, in de auto voor je naar binnen gaat.' },
+      { lijst: [
+        'Ga zitten of liggen en sluit je mond. Laat je tong ontspannen tegen je gehemelte rusten, net achter je voortanden.',
+        'Leg één hand op je borst en één hand onder je navel.',
+        'Adem langzaam in door je neus en stel je voor dat de lucht zacht en warm naar binnen stroomt, helemaal tot onder je onderste hand.',
+        'Adem rustig uit, ook door je neus, en laat de uitademing iets langer duren dan de inademing.',
+        'Herhaal dit vijf tot tien keer. Merk op dat je onderste hand meer gaat bewegen dan je bovenste.',
+      ] },
+      { tekst: 'Forceer niets. Het gaat er niet om dat je zo diep mogelijk ademt, maar zo zacht mogelijk.' },
+
+      { kop: 'Acupressuurpunt: Dikke Darm 20, \'Welkom geur\'' },
+      { tekst: 'De Dikke Darm is de partner van de Long binnen het element Metaal. Het laatste punt van de Dikke Darmmeridiaan ligt precies naast de neus, en de naam zegt al veel: Yingxiang, \'Welkom geur\'. Het is het punt dat de neus opent, zodat je weer kunt ruiken, proeven en vrij kunt ademen.' },
+      { tekst: 'Waar vind je het? Aan beide kanten van je neus, in het groefje naast de neusvleugel, ter hoogte van het breedste deel van je neusgat.' },
+      { tekst: 'Hoe werk je ermee? Leg de toppen van je wijsvingers aan beide kanten tegelijk op het punt. Maak kleine, rustige cirkels met zachte druk, ongeveer een minuut. Adem ondertussen langzaam door je neus. Veel mensen merken dat de neus wat ruimer aanvoelt en dat de adem vanzelf dieper wordt.' },
+      { tekst: 'Je kunt dit punt mooi combineren met de ademoefening hierboven: eerst een minuut \'Welkom geur\', daarna vijf rustige ademhalingen tot in je buik.' },
+
+      { kop: 'Tot slot' },
+      { tekst: 'Je neus is de voordeur van je Long. Wanneer je door die voordeur ademt, geef je je lichaam de tijd om te verwarmen, te ontvangen en te zakken. Je adem wordt langzamer, dieper en zachter, en je hoofd krijgt de kans om stiller te worden.' },
+      { tekst: 'Het mooie is dat je hier niets voor nodig hebt. Alleen een moment van aandacht, je eigen handen en de bereidheid om even te luisteren.' },
+      { tekst: 'Dus vraag ik je nog één keer: adem in. Door je neus. En voel waar die adem naartoe wil.' },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
