@@ -176,7 +176,7 @@ export default function OneDayRetreatPage() {
                   <p><strong className="text-primair">Tijd:</strong> 10.00 – 16.30 uur</p>
                   <p><strong className="text-primair">Locatie:</strong> de yogazolder van Oker in Schipluiden</p>
                   <p><strong className="text-primair">Investering:</strong> € 158,-</p>
-                  <p><strong className="text-primair">Snelle beslissersprijs:</strong> € 122,- (t/m 5 december)</p>
+                  <p><strong className="text-primair">Snelle beslissersprijs:</strong> € 140,- (t/m 15 januari)</p>
                   <p><strong className="text-primair">Groepsgrootte:</strong> maximaal 14 deelnemers</p>
                 </div>
                 <p className="font-bold text-primair mb-2 reveal">Inclusief:</p>
@@ -225,7 +225,7 @@ export default function OneDayRetreatPage() {
             Meld je aan voor het One Day Retreat →
           </a>
           <p className="text-tekst/60 text-sm mt-4 reveal">
-            Meld je uiterlijk 5 december aan voor de snelle beslissersprijs van € 122,-.
+            Meld je uiterlijk 15 januari aan voor de snelle beslissersprijs van € 140,-.
           </p>
         </section>
       </div>
