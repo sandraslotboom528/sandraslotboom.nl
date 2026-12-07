@@ -104,7 +104,7 @@ export default function TrainingPage() {
             Ja, ik wil weten wat ik zelf kan doen →
           </a>
           <p className="text-tekst/60 text-sm mt-4 reveal">
-            Online opleiding · in je eigen tempo · nu instappen voor €185,- (t/m 5 december)
+            Online opleiding · in je eigen tempo · nu instappen voor €250,- (t/m 1 januari 2027)
           </p>
         </section>
 
@@ -320,16 +320,15 @@ export default function TrainingPage() {
             Van zoeken naar losse gezondheidstips naar weten wat jij dagelijks voor je lichaam kunt doen.
           </p>
           <div className="bg-wit rounded-2xl p-8 mb-8 text-left reveal">
-            <h3 className="text-xl font-bold text-primair mb-4">Stap nu in voor €185,-</h3>
+            <h3 className="text-xl font-bold text-primair mb-4">Stap nu in voor €250,-</h3>
             <p className="text-tekst/80 leading-relaxed mb-4">
               De eerste 5 modules staan voor je klaar, inclusief de module met de acupressuurpunten. Je kunt
               dus meteen beginnen en ze in je eigen tempo doorlopen.
             </p>
             <p className="text-tekst/80 leading-relaxed mb-4">
-              De opleiding groeit de komende tijd verder. De instapprijs van €185,- geldt nog t/m 5 december,
-              daarna gaat de prijs naar €250,-. Die prijs geldt t/m 1 januari. Dan is de volgende module klaar en
-              gaat de prijs verder omhoog. Als je nu instapt, krijg je alle volgende modules erbij zonder extra te
-              betalen. Je betaalt dus één keer en groeit mee met de volledige opleiding.
+              De opleiding groeit de komende tijd verder. De instapprijs van €250,- geldt nog t/m 1 januari 2027.
+              Dan is de volgende module klaar en gaat de prijs omhoog naar €320,-. Als je nu instapt, krijg je alle
+              volgende modules erbij zonder extra te betalen. Je betaalt dus één keer en groeit mee met de volledige opleiding.
             </p>
             <p className="text-tekst/80 leading-relaxed mb-4">
               Ook zijn er 2 Q&amp;A’s inbegrepen waarin je jouw vragen kunt stellen over de theorie, de
@@ -346,7 +345,7 @@ export default function TrainingPage() {
           </div>
           <a href={TRAINING_URL} target="_blank" rel="noopener noreferrer"
             className="inline-block bg-primair text-wit font-bold px-8 py-3 rounded-full hover:opacity-90 transition-opacity reveal">
-            Ja, ik stap in voor €185,- →
+            Ja, ik stap in voor €250,- →
           </a>
         </section>
       </div>
