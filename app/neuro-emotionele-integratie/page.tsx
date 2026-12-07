@@ -157,8 +157,14 @@ export default function NeiPage() {
               <p><strong className="text-primair">Duur:</strong> 60 minuten</p>
               <p><strong className="text-primair">Locatie:</strong> Omanstraat 58 in Delft of online via Zoom</p>
               <p>
-                <strong className="text-primair">Investering:</strong> €86,- per sessie. Mijn behandelingen worden
-                niet vergoed door de zorgverzekeraar.
+                <strong className="text-primair">Investering:</strong> €86,- per sessie, vanaf 1 januari 2027
+                €90,50. Mijn behandelingen worden niet vergoed door de zorgverzekeraar.
+              </p>
+              <p><strong className="text-primair">Strippenkaart 3 sessies:</strong> €244,50, vanaf 1 januari 2027 €266,- (6 maanden geldig)</p>
+              <p><strong className="text-primair">Strippenkaart 5 sessies:</strong> €405,50, vanaf 1 januari 2027 €437,- (12 maanden geldig)</p>
+              <p>
+                Je kunt een strippenkaart gebruiken voor NEI, acupunctuur en voetreflex, ook in combinatie met
+                elkaar.
               </p>
             </div>
           </div>

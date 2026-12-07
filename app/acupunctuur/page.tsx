@@ -282,8 +282,15 @@ export default function AcupunctuurPage() {
             <p><strong className="text-primair">Duur:</strong> 60 minuten</p>
             <p><strong className="text-primair">Locatie:</strong> Omanstraat 58 in Delft</p>
             <p>
-              <strong className="text-primair">Investering:</strong> €86,- per behandeling, een behandeling duurt
-              60 minuten. (Mijn behandelingen worden niet vergoed door de zorgverzekeraar.)
+              <strong className="text-primair">Investering:</strong> €86,- per behandeling, vanaf 1 januari 2027
+              €90,50. Een behandeling duurt 60 minuten. (Mijn behandelingen worden niet vergoed door de
+              zorgverzekeraar.)
+            </p>
+            <p><strong className="text-primair">Strippenkaart 3 behandelingen:</strong> €244,50, vanaf 1 januari 2027 €266,- (6 maanden geldig)</p>
+            <p><strong className="text-primair">Strippenkaart 5 behandelingen:</strong> €405,50, vanaf 1 januari 2027 €437,- (12 maanden geldig)</p>
+            <p>
+              Je kunt een strippenkaart gebruiken voor acupunctuur, NEI en voetreflex, ook in combinatie met
+              elkaar.
             </p>
           </div>
         </div>

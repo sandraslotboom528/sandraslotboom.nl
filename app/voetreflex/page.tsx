@@ -285,7 +285,13 @@ export default function VoetreflexPage() {
             <h2 className="text-2xl font-bold text-primair mb-6 reveal">Praktische info</h2>
             <div className="bg-achtergrond rounded-2xl p-8 space-y-2 text-tekst/80 leading-relaxed mb-10 reveal">
               <p><strong className="text-primair">Duur:</strong> 60 minuten</p>
-              <p><strong className="text-primair">Investering:</strong> €86,- per behandeling</p>
+              <p><strong className="text-primair">Investering:</strong> €86,- per behandeling, vanaf 1 januari 2027 €90,50</p>
+              <p><strong className="text-primair">Strippenkaart 3 behandelingen:</strong> €244,50, vanaf 1 januari 2027 €266,- (6 maanden geldig)</p>
+              <p><strong className="text-primair">Strippenkaart 5 behandelingen:</strong> €405,50, vanaf 1 januari 2027 €437,- (12 maanden geldig)</p>
+              <p>
+                Je kunt een strippenkaart gebruiken voor voetreflex, acupunctuur en NEI, ook in combinatie met
+                elkaar.
+              </p>
               <p><strong className="text-primair">Locatie:</strong> Omanstraat 58 in Delft</p>
             </div>
             <div className="text-center">
