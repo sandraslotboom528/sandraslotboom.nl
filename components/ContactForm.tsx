@@ -1,5 +1,11 @@
 'use client';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+
+// Vooraf ingevulde berichten, te kiezen via /contact?aanmelding=<sleutel>
+const VOORAF_INGEVULD: Record<string, string> = {
+  jaarlegging:
+    'Ik wil me graag aanmelden voor de workshop "Jouw jaar in kaarten" (jaarlegging) op zondag 3 januari 2027.',
+};
 
 // ← Vul hier jouw Web3Forms access key in. Vraag die gratis aan op
 // https://web3forms.com/ (vul je e-mailadres in, je krijgt de sleutel per mail).
@@ -18,6 +24,11 @@ export default function ContactForm() {
   const [email, setEmail] = useState('');
   const [bericht, setBericht] = useState('');
   const [status, setStatus] = useState<Status>('idle');
+
+  useEffect(() => {
+    const sleutel = new URLSearchParams(window.location.search).get('aanmelding');
+    if (sleutel && VOORAF_INGEVULD[sleutel]) setBericht(VOORAF_INGEVULD[sleutel]);
+  }, []);
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();

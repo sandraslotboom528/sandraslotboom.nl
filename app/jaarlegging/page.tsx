@@ -7,7 +7,9 @@ export const metadata: Metadata = {
     'Workshop jaarlegging op zondag 3 januari 2027 in Delft: met meditatie, zelfacupressuur en orakelkaarten maak je je eigen jaarlegging voor 2027.',
 };
 
-const AANMELD_URL = 'https://laposta.nl/f/ssgx4sntuu6k';
+// Tijdelijk via het contactformulier, zolang het Laposta-formulier aanmeldingen niet verwerkt.
+// Terugzetten naar: 'https://laposta.nl/f/ssgx4sntuu6k'
+const AANMELD_URL = '/contact?aanmelding=jaarlegging';
 
 const stappen = [
   {
@@ -96,7 +98,7 @@ export default function JaarleggingPage() {
             voor de overgang naar het nieuwe jaar en twaalf maandkaarten waar je in de loop van 2027 bij kunt
             terugkomen.
           </p>
-          <a href={AANMELD_URL} target="_blank" rel="noopener noreferrer" className={knop}>
+          <a href={AANMELD_URL} className={knop}>
             Ik wil meedoen →
           </a>
         </section>
@@ -177,7 +179,7 @@ export default function JaarleggingPage() {
               terug te komen?
             </p>
             <p className="font-bold text-primair mb-8 reveal">Dan zie ik je graag op 3 januari.</p>
-            <a href={AANMELD_URL} target="_blank" rel="noopener noreferrer" className={knop}>
+            <a href={AANMELD_URL} className={knop}>
               Ja, ik doe mee voor € 27,50 →
             </a>
           </div>
