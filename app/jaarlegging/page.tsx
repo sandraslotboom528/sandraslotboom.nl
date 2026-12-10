@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     'Workshop jaarlegging op zondag 3 januari 2027 in Delft: met meditatie, zelfacupressuur en orakelkaarten maak je je eigen jaarlegging voor 2027.',
 };
 
-const AANMELD_URL = 'https://laposta.nl/f/ssb4cojodobj';
+const AANMELD_URL = 'https://laposta.nl/f/ssgx4sntuu6k';
 
 const stappen = [
   {
