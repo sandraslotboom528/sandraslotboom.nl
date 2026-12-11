@@ -3193,6 +3193,76 @@ export const blogPosts: BlogPost[] = [
       { tekst: 'Dus vraag ik je nog één keer: adem in. Door je neus. En voel waar die adem naartoe wil.' },
     ],
   },
+  {
+    slug: 'orgaanklok',
+    titel: 'De Orgaanklok volgens de Chinese geneeskunde – wat vertellen de twaalf tijdvakken?',
+    datum: '2026-12-11',
+    samenvatting: 'Rond halfdrie wakker, een middagdip om drie uur? De Orgaanklok neemt je in twaalf stappen mee door een etmaal, met bij elk tijdvak een vraag om naast je eigen dag te leggen.',
+    foto: '/fotos/blog-orgaanklok.jpg',
+    inhoud: [
+      { tekst: 'Je wordt een paar nachten achter elkaar rond halfdrie wakker. Tegen het einde van de ochtend kun je je goed concentreren, maar rond drie uur ’s middags zakt je energie weg. En zodra je ’s avonds eindelijk op de bank zit, merk je pas hoe hoog je schouders de hele dag hebben gezeten.' },
+      { tekst: 'Als je een tijdje oplet, ontdek je dat sommige dingen steeds op ongeveer hetzelfde moment gebeuren. In de traditionele Chinese geneeskunde kijken we ook naar dat ritme. Een van de manieren om dat te doen, is met de Orgaanklok. Die neemt je in twaalf stappen mee door een etmaal, van je eerste diepe zucht in de ochtend tot het moment waarop je weer in slaap valt.' },
+
+      { kop: 'Hoe werkt de Orgaanklok?' },
+      { tekst: 'De Orgaanklok verdeelt de dag en nacht in twaalf blokken van twee uur. Elk tijdvak hoort bij een van de twaalf Organen. Dit is ook de volgorde waarin de Qi door de meridianen stroomt.' },
+      { tekst: 'De namen op de klok komen je waarschijnlijk bekend voor. Je ziet onder andere de Long, de Maag en de Lever. Binnen de Chinese geneeskunde staat zo’n naam voor een breder geheel van functies en verbanden. De Milt speelt bijvoorbeeld een grote rol in de traditionele uitleg over voeding en energie. En bij de Nier gaat het ook over Jing, de essentie die in dit model samenhangt met groei, ontwikkeling en ouder worden. Vandaar de hoofdletters in al mijn blogs.' },
+      { tekst: 'Hieronder neem ik je mee langs de twaalf tijdvakken. Bij elk tijdvak lees je iets over de traditionele functie en krijg je een vraag of voorbeeld waarmee je die kunt verbinden aan je eigen dag.' },
+
+      { kop: '03.00–05.00 uur | Long' },
+      { tekst: 'De Long hoort bij het Metaalelement. Een van de bekendste functies van de Long binnen de Chinese geneeskunde is de verbinding met de ademhaling en de Qi die we uit de lucht opnemen. Bij Metaal gebruik ik de adem graag om twee bewegingen voelbaar te maken. Je neemt iets op bij de inademing en geeft iets af bij de uitademing.' },
+      { tekst: 'Je kunt dat ook overdag opmerken. Hoe adem je wanneer je met volle aandacht achter je scherm zit? Misschien houd je ongemerkt even je adem vast terwijl je een lastige mail schrijft. Of misschien komt er pas een diepe zucht zodra je je laptop dichtklapt. Zo’n zucht kan een moment zijn waarop je merkt hoeveel inspanning iets je eigenlijk kostte.' },
+
+      { kop: '05.00–07.00 uur | Dikke Darm' },
+      { tekst: 'Ook de Dikke Darm hoort bij Metaal. De traditionele functie van dit orgaan heeft te maken met het afvoeren van wat na de vertering overblijft. Dat maakt de Dikke Darm voor mij ook een mooie ingang voor het bredere thema loslaten.' },
+      { tekst: 'Dat mag heel praktisch zijn. Je kunt je ochtend beginnen met het gesprek van gisteren nog in je hoofd, terwijl je ondertussen al bedenkt wat er vandaag allemaal moet gebeuren. Soms helpt het om één ding op te schrijven waar je later op terug wilt komen. Dan hoef je het tijdens het ontbijt tenminste niet steeds opnieuw te bedenken. Wat draag jij ’s ochtends vaak nog mee van de dag ervoor?' },
+
+      { kop: '07.00–09.00 uur | Maag' },
+      { tekst: 'De Maag hoort bij het Aarde-element. Binnen de Chinese geneeskunde ontvangt de Maag wat je eet en drinkt en begint daar de vertering. Dit tijdvak valt voor veel mensen samen met het ontbijt, dus het biedt een herkenbaar moment om eens te kijken naar hoe je eet.' },
+      { tekst: 'Misschien vind je het heerlijk om rustig aan tafel te zitten. Misschien eet je de eerste helft van je boterham terwijl je je tas inpakt en de tweede helft onderweg. Probeer eens op twee ochtenden hetzelfde te eten, maar geef jezelf op één ochtend de tijd om erbij te gaan zitten. Hoe smaakt je ontbijt? Wanneer merk je dat je genoeg hebt? Zulke kleine verschillen kun je vaak pas voelen als je er even bij stilstaat. (En als je volgens de Chinese geneeskunde wilt eten: neem eens een warm ontbijt)' },
+
+      { kop: '09.00–11.00 uur | Milt' },
+      { tekst: 'De Milt hoort net als de Maag bij Aarde. In de traditionele uitleg helpt de Milt om voeding om te zetten en het bruikbare ervan door het lichaam te verspreiden. Waar de Maag ontvangt, ligt bij de Milt de nadruk op verwerken.' },
+      { tekst: 'Ik vind verwerken een mooi woord om ook eens naast je ochtend te leggen. Misschien heb je tegen elf uur al berichten gelezen, afspraken gemaakt en drie keer bedacht wat je als eerste zou doen. Hoe voelt een ochtend waarop je één taak rustig kunt afmaken? Merk je verschil in hoeveel aandacht je daarna nog over hebt? Dat is een concrete manier om te onderzoeken wat jouw ochtend van je vraagt.' },
+
+      { kop: '11.00–13.00 uur | Hart' },
+      { tekst: 'Het Hart hoort bij het Vuurelement. In de Chinese geneeskunde heeft het Hart een relatie met Bloed en met Shen. Dat laatste begrip wordt vaak vertaald als geest en heeft onder meer te maken met bewustzijn en de manier waarop je aanwezig bent in contact met jezelf en anderen.' },
+      { tekst: 'Bij Vuur denk ik ook aan plezier, warmte en verbinding. Misschien herken je dat een lunchpauze heel anders voelt als je even echt met iemand praat. Of dat je na een ochtend vol overleg juist geniet van tien minuten alleen buiten. Waar krijg jij rond het midden van de dag zin in? Het antwoord kan per dag verschillen, zelfs als je agenda er precies hetzelfde uitziet.' },
+
+      { kop: '13.00–15.00 uur | Dunne Darm' },
+      { tekst: 'De Dunne Darm hoort ook bij Vuur. In de traditionele beschrijving maakt de Dunne Darm onderscheid tussen het bruikbare en het onbruikbare uit wat verder verteerd wordt. Dat onderscheid is ook een beeld dat je kunt gebruiken als er veel op je afkomt.' },
+      { tekst: 'Stel, je komt terug van je lunch en ziet vier nieuwe berichten. Iemand heeft vandaag een antwoord nodig, iemand stuurt iets ter info en twee dingen kunnen prima wachten. Toch kun je het gevoel krijgen dat alles aandacht vraagt. Het thema van de Dunne Darm geeft je dan een eenvoudige vraag voor de middag. Waar moet ik nu iets mee en wat mag blijven liggen?' },
+
+      { kop: '15.00–17.00 uur | Blaas' },
+      { tekst: 'De Blaas hoort bij het Waterelement. In de traditionele Orgaanleer speelt de Blaas een rol bij het opslaan en uitscheiden van urine. Wie met acupressuur bezig is, kan bij de Blaas ook denken aan de Blaasmeridiaan, die onder meer langs de achterkant van het lichaam loopt.' },
+      { tekst: 'Voor veel mensen is dit het deel van de middag waarin ze zich realiseren hoe lang ze al in dezelfde houding zitten. Je staat op om wat te drinken en voelt ineens je onderrug of de achterkant van je benen. Let eens op wanneer je dat voor het eerst merkt. Is dat pas als je opstaat, of voelde je het al eerder terwijl je nog even door wilde werken?' },
+
+      { kop: '17.00–19.00 uur | Nier' },
+      { tekst: 'Bij de Nier, die ook bij Water hoort, komen we het begrip Jing tegen. In de Chinese geneeskunde wordt Jing verbonden met je constitutie, groei, ontwikkeling en het ouder worden. Als ik over dit tijdvak vertel, gebruik ik het graag om stil te staan bij de verhouding tussen inspanning en herstel.' },
+      { tekst: 'Misschien sluit je om vijf uur je werkdag af en begint thuis meteen de volgende ronde. Je haalt boodschappen, kookt en regelt ondertussen nog iets voor morgen. Op zulke dagen merk je soms pas na het eten hoe moe je bent. Wat helpt jou om de overgang tussen middag en avond te voelen? Voor de een is dat een stukje lopen. Voor de ander is het vijf minuten zitten voordat de pannen op het vuur gaan.' },
+
+      { kop: '19.00–21.00 uur | Pericard' },
+      { tekst: 'Het Pericard wordt ook wel het Hartzakje of de Hartbeschermer genoemd. Binnen de traditionele Chinese geneeskunde hoort het bij Vuur en wordt het verbonden met de bescherming van het Hart. Ik gebruik dat beeld graag om te onderzoeken hoeveel ruimte je hebt voor contact.' },
+      { tekst: 'Soms kijk je de hele dag uit naar een avond met een vriendin. Op een andere dag zegt iemand thuis alleen maar ‘hoe was je dag?’ en merk je dat zelfs die vraag even te veel is. Je behoefte aan contact kan veranderen met wat er die dag van je gevraagd is. Hoe merk jij dat je zin hebt om iets te delen? En waaraan voel je dat je eerst even tijd voor jezelf nodig hebt?' },
+
+      { kop: '21.00–23.00 uur | Driewarmer' },
+      { tekst: 'De Driewarmer, ook bekend als San Jiao, hoort bij Vuur. De naam verwijst naar drie gebieden in het lichaam, die in de Chinese geneeskunde worden beschreven als een bovenste, middelste en onderste deel. De Driewarmer helpt in dit traditionele model onder meer om te beschrijven hoe lichaamsvloeistoffen zich door die gebieden bewegen.' },
+      { tekst: 'Als ik de klok naast een gewone dag leg, valt dit tijdvak vaak samen met de overgang naar de nacht. Misschien poets je je tanden terwijl je in je hoofd nog een antwoord formuleert op een bericht van vanmiddag. Of je merkt dat je al veel eerder rustiger wordt als je na het eten een boek pakt. Waaraan merk jij dat je dag voor je gevoel klaar is?' },
+
+      { kop: '23.00–01.00 uur | Galblaas' },
+      { tekst: 'De Galblaas hoort bij het Houtelement. Het opslaan en afgeven van gal hoort bij de traditionele beschrijving van dit orgaan. In de Chinese geneeskunde wordt de Galblaas ook in verband gebracht met besluitvaardigheid. Dat vind ik een herkenbaar thema voor het moment waarop je hoofd nog druk is met morgen.' },
+      { tekst: 'Misschien lig je in bed te denken aan een besluit dat je al dagen voor je uitschuift. Wil ik op die uitnodiging ingaan? Ga ik dat gesprek deze week voeren? Soms kom je erachter dat je de keuze eigenlijk al hebt gemaakt. Soms heb je eerst nog één stukje informatie nodig. Welke van die twee is bij jou aan de hand als je ’s avonds blijft malen?' },
+
+      { kop: '01.00–03.00 uur | Lever' },
+      { tekst: 'Ook de Lever hoort bij Hout. Een belangrijke traditionele functie van de Lever is het bevorderen van een vrije beweging van Qi. Bij die beweging denk ik ook aan hoe je reageert als iets tegenzit of anders loopt dan je had bedacht. Kun je een andere richting kiezen? Of merk je dat je nog lang blijft hangen in wat er had móéten gebeuren?' },
+      { tekst: 'Je komt dit tijdvak vaak tegen als mensen het hebben over ’s nachts wakker worden. Word je rond halfdrie wakker, dan valt dat op de Orgaanklok in het tijdvak van de Lever. Het tijdstip op zichzelf geeft geen uitsluitsel over de oorzaak. Kijk ook eens naar wat je verder merkt. Draaide je je om en sliep je weer verder? Voelde je onrust? En zag de dag ervoor er ongeveer hetzelfde uit als de andere dagen waarop het gebeurde?' },
+
+      { kop: 'Wat herken jij in je eigen ritme?' },
+      { tekst: 'Wil je de Orgaanklok eens naast je eigen dag leggen? Kies één moment dat vaker terugkomt. Dat kan het wakker worden zijn, maar ook een middagdip of het moment waarop je merkt dat je schouders gespannen zijn. Schrijf een paar dagen kort op hoe laat het was, wat je voelde en wat je daarvoor deed. Kijk ook naar dagen waarop het anders loopt. Misschien blijft de dip weg op je vrije dag of merk je de spanning al vóór je eerste vergadering, terwijl je dacht dat die pas aan het eind van je werkdag begon.' },
+      { tekst: 'Dat is wat ik zo interessant vind aan de Orgaanklok. Hij maakt het tijdstip onderdeel van je observatie. En zodra je ook kijkt naar wat je op dat moment doet en voelt, krijg je een veel beter beeld van hoe jouw dag verloopt.' },
+      { tekst: 'In mijn 5 elementen (zelf)acupressuurtraining komt de Orgaanklok terug wanneer je de meridianen beter leert kennen. Je ontdekt dan wat hun volgorde met acupressuur te maken heeft. Wil je die samenhang leren begrijpen én toepassen? Bekijk dan mijn 5 elementen (zelf)acupressuurtraining.', linkTekst: 'Bekijk dan mijn 5 elementen (zelf)acupressuurtraining', linkHref: '/training-5-elementen-acupressuur' },
+      { cta: 'Bekijk de 5 elementen (zelf)acupressuurtraining →', href: '/training-5-elementen-acupressuur' },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
