@@ -4,10 +4,10 @@ import ScrollReveal from '@/components/ScrollReveal';
 export const metadata: Metadata = {
   title: 'Jouw jaar in kaarten',
   description:
-    'Workshop jaarlegging op zondag 3 januari 2027 in Delft: met meditatie, zelfacupressuur en orakelkaarten maak je je eigen jaarlegging voor 2027.',
+    'Workshop jaarlegging op woensdag 6 januari 2027 in Delft: met meditatie, zelfacupressuur en orakelkaarten maak je je eigen jaarlegging voor 2027.',
 };
 
-const AANMELD_URL = 'https://laposta.nl/f/ssgx4sntuu6k';
+const AANMELD_URL = 'https://laposta.nl/f/ssxvbtojburo';
 
 const stappen = [
   {
@@ -77,10 +77,10 @@ export default function JaarleggingPage() {
         {/* Intro */}
         <section className="max-w-3xl mx-auto px-6 py-16">
           <p className="text-lg font-bold text-primair/90 leading-relaxed mb-2 reveal">
-            Workshop met meditatie, zelfacupressuur en orakelkaarten op 3 januari 2027
+            Workshop met meditatie, zelfacupressuur en orakelkaarten op 6 januari 2027
           </p>
           <p className="text-tekst/60 mb-8 reveal">
-            Zondag 3 januari 2027 · 10.00 uur tot ongeveer 11.30 uur, met uitloop tot 12.00 uur · Omanstraat 58 ·
+            Woensdag 6 januari 2027 · 19.30 uur tot ongeveer 21.00 uur, met uitloop tot 21.30 uur · Omanstraat 58 ·
             € 27,50
           </p>
           <p className="text-tekst/80 leading-relaxed mb-4 reveal">
@@ -90,7 +90,7 @@ export default function JaarleggingPage() {
             Maar heb je ook even stilgestaan bij hoe je je dagen eigenlijk wilt beleven?
           </p>
           <p className="text-tekst/80 leading-relaxed mb-8 reveal">
-            Tijdens deze workshop neem je daar een ochtend de tijd voor. Je staat stil bij wat je uit 2026 wilt
+            Tijdens deze workshop neem je daar een avond de tijd voor. Je staat stil bij wat je uit 2026 wilt
             meenemen en waar je in 2027 meer ruimte voor wilt maken. Met begeleide meditaties, zachte zelfacupressuur
             en orakelkaarten maak je je eigen jaarlegging. Aan het einde heb je één centrale jaarkaart, drie kaarten
             voor de overgang naar het nieuwe jaar en twaalf maandkaarten waar je in de loop van 2027 bij kunt
@@ -147,7 +147,7 @@ export default function JaarleggingPage() {
           <div className="max-w-3xl mx-auto px-6 py-16">
             <h2 className="text-2xl font-bold text-primair mb-6 reveal">Is deze workshop iets voor jou?</h2>
             <p className="text-tekst/80 leading-relaxed mb-4 reveal">
-              Deze ochtend past bij je als je het jaar graag bewust wilt beginnen, nieuwsgierig bent naar
+              Deze avond past bij je als je het jaar graag bewust wilt beginnen, nieuwsgierig bent naar
               orakelkaarten of het fijn vindt om eens rustig stil te staan bij wat jij belangrijk vindt.
             </p>
             <p className="text-tekst/80 leading-relaxed mb-4 reveal">
@@ -162,8 +162,8 @@ export default function JaarleggingPage() {
         <section className="max-w-3xl mx-auto px-6 py-16">
           <h2 className="text-2xl font-bold text-primair mb-6 reveal">Praktische informatie</h2>
           <div className="bg-wit rounded-2xl p-8 space-y-2 text-tekst/80 leading-relaxed reveal">
-            <p><strong className="text-primair">Datum:</strong> zondag 3 januari 2027</p>
-            <p><strong className="text-primair">Tijd:</strong> 10.00–11.30 uur, met mogelijke uitloop tot 12.00 uur</p>
+            <p><strong className="text-primair">Datum:</strong> woensdag 6 januari 2027</p>
+            <p><strong className="text-primair">Tijd:</strong> 19.30–21.00 uur, met mogelijke uitloop tot 21.30 uur</p>
             <p><strong className="text-primair">Locatie:</strong> Omanstraat 58 in Delft</p>
             <p><strong className="text-primair">Prijs:</strong> € 27,50 per persoon (maximaal 4 deelnemers)</p>
           </div>
@@ -173,10 +173,10 @@ export default function JaarleggingPage() {
         <section className="bg-wit">
           <div className="max-w-3xl mx-auto px-6 py-16 text-center">
             <p className="text-tekst/80 leading-relaxed mb-4 reveal">
-              Wil je het nieuwe jaar beginnen met een ochtend voor jezelf en een persoonlijke jaarlegging om later bij
+              Wil je het nieuwe jaar beginnen met een avond voor jezelf en een persoonlijke jaarlegging om later bij
               terug te komen?
             </p>
-            <p className="font-bold text-primair mb-8 reveal">Dan zie ik je graag op 3 januari.</p>
+            <p className="font-bold text-primair mb-8 reveal">Dan zie ik je graag op 6 januari.</p>
             <a href={AANMELD_URL} target="_blank" rel="noopener noreferrer" className={knop}>
               Ja, ik doe mee voor € 27,50 →
             </a>

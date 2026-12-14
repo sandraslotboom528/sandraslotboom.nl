@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 // Vooraf ingevulde berichten, te kiezen via /contact?aanmelding=<sleutel>
 const VOORAF_INGEVULD: Record<string, string> = {
   jaarlegging:
-    'Ik wil me graag aanmelden voor de workshop "Jouw jaar in kaarten" (jaarlegging) op zondag 3 januari 2027.',
+    'Ik wil me graag aanmelden voor de workshop "Jouw jaar in kaarten" (jaarlegging) op woensdag 6 januari 2027.',
 };
 
 // ← Vul hier jouw Web3Forms access key in. Vraag die gratis aan op
