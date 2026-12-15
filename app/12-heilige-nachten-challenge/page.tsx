@@ -241,7 +241,6 @@ export default function HeiligeNachtenChallengePage() {
                 <li>Jouw persoonlijke kompas met twaalf woorden.</li>
                 <li>Jouw richtinggevende woord voor het nieuwe jaar.</li>
                 <li>Jouw persoonlijke 5-elementenmanifest.</li>
-                <li>Een afsluitende reflectie.</li>
               </ul>
             </div>
           </div>
@@ -292,7 +291,6 @@ export default function HeiligeNachtenChallengePage() {
         <div className="bg-wit rounded-2xl p-8 space-y-2 text-tekst/80 leading-relaxed mb-8 reveal">
           <p><strong className="text-primair">Start:</strong> 25 december 2026</p>
           <p><strong className="text-primair">Laatste nacht:</strong> 5 januari 2027</p>
-          <p><strong className="text-primair">Afsluitende reflectie:</strong> 6 januari 2027</p>
           <p><strong className="text-primair">Tijdsinvestering:</strong> ongeveer 10 tot 15 minuten per dag</p>
           <p><strong className="text-primair">Waar:</strong> online, vanuit je eigen vertrouwde omgeving</p>
           <p>
