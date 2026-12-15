@@ -3371,12 +3371,12 @@ export const blogPosts: BlogPost[] = [
       { tekst: 'De 12 heilige nachten zijn een mooie gelegenheid om kennis te maken met de verschillende kwaliteiten van de 5 elementen. Maar deze kwaliteiten zijn natuurlijk niet alleen tijdens deze bijzondere periode aanwezig.' },
       { tekst: 'Iedere dag bewegen we tussen loslaten en vasthouden, rust en activiteit, groei en verstilling, verbinding en afzondering.' },
       { tekst: 'Door de 5 elementen beter te leren begrijpen, kun je ook jezelf beter leren begrijpen. Je leert herkennen welke beweging op een bepaald moment nodig is en hoe je jezelf daarin kunt ondersteunen.' },
-      { tekst: 'In mijn 5 elementen acupressuuropleiding neem ik je mee in de wereld van de 5 elementen, Qi, Yin en Yang, meridianen en acupressuurpunten. Je leert verbanden leggen tussen je lichamelijke klachten, emoties en leefstijl vanuit de Chinese Geneeskunde en ontdekt hoe je met zelfacupressuur je eigen welzijn kunt ondersteunen.', linkTekst: '5 elementen acupressuuropleiding', linkHref: '/training-5-elementen-acupressuur' },
-      { tekst: 'Niet alleen tijdens de 12 heilige nachten, maar gedurende het hele jaar.' },
-      { tekst: 'Want gezondheid in eigen hand nemen begint ook met leren luisteren naar jezelf.' },
       { lijst: ['Laat Metaal je leren loslaten.', 'Laat Water je leren vertrouwen.', 'Laat Hout je leren groeien.', 'Laat Vuur je leren genieten.', 'Laat Aarde je leren thuiskomen bij jezelf.'] },
       { tekst: 'En geef jezelf de tijd om iedere beweging op haar eigen moment te laten ontstaan.' },
-      { cta: 'Bekijk de 5 elementen acupressuuropleiding →', href: '/training-5-elementen-acupressuur' },
+
+      { kop: 'Beleef de 12 heilige nachten zelf' },
+      { tekst: 'Wil je de 12 heilige nachten niet alleen lezen, maar ook zelf beleven? In mijn 12-daagse challenge 12 heilige nachten – 5 elementen, 1 reis naar binnen ga je met zelfacupressuur, de wijsheid van de 5 elementen en jouw persoonlijke kompas voor 2027 aan de slag. Van 25 december 2026 t/m 5 januari 2027, voor € 9,50.', linkTekst: '12-daagse challenge', linkHref: '/12-heilige-nachten-challenge' },
+      { cta: 'Doe mee met de 12 heilige nachten challenge →', href: '/12-heilige-nachten-challenge' },
     ],
   },
 ];
