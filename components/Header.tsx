@@ -21,7 +21,6 @@ const navLinks: NavLink[] = [
     ],
   },
   { href: '/opleiding-5-elementen-acupressuur', label: 'Acupressuuropleiding' },
-  { href: '/jaarlegging', label: 'Workshop jaarlegging' },
   { href: '/gratis-e-book-acupressuur', label: 'Gratis e-book' },
   { href: '/blog',          label: 'Blog'         },
   { href: '/over-mij',      label: 'Over mij'     },
