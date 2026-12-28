@@ -30,7 +30,7 @@ const diensten: { naam: string; beschrijving: string; link: string; external?: b
   },
   {
     naam: 'Acupressuuropleiding',
-    beschrijving: 'Voor wie zelf aan de slag wil met de 5 elementen, leer de signalen van je lichaam herkennen en stel je eigen acupressuurroutine samen van maximaal 10–15 minuten per dag.',
+    beschrijving: 'Voor masseurs, reflexzonetherapeuten en andere lichaamswerkers die acupressuur willen toevoegen aan hun praktijk. Leer online en in je eigen tempo welk punt je kiest én waarom.',
     link: '/opleiding-5-elementen-acupressuur',
   },
 ];
