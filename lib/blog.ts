@@ -3374,9 +3374,8 @@ export const blogPosts: BlogPost[] = [
       { lijst: ['Laat Metaal je leren loslaten.', 'Laat Water je leren vertrouwen.', 'Laat Hout je leren groeien.', 'Laat Vuur je leren genieten.', 'Laat Aarde je leren thuiskomen bij jezelf.'] },
       { tekst: 'En geef jezelf de tijd om iedere beweging op haar eigen moment te laten ontstaan.' },
 
-      { kop: 'Beleef de 12 heilige nachten zelf' },
-      { tekst: 'Wil je de 12 heilige nachten niet alleen lezen, maar ook zelf beleven? In mijn 12-daagse challenge 12 heilige nachten – 5 elementen, 1 reis naar binnen ga je met zelfacupressuur, de wijsheid van de 5 elementen en jouw persoonlijke kompas voor 2027 aan de slag. Van 25 december 2026 t/m 5 januari 2027, voor € 9,50.', linkTekst: '12-daagse challenge', linkHref: '/12-heilige-nachten-challenge' },
-      { cta: 'Doe mee met de 12 heilige nachten challenge →', href: '/12-heilige-nachten-challenge' },
+      { kop: 'De 12 heilige nachten challenge' },
+      { tekst: 'In mijn 12-daagse challenge 12 heilige nachten – 5 elementen, 1 reis naar binnen gaan de deelnemers met zelfacupressuur, de wijsheid van de 5 elementen en hun persoonlijke kompas voor 2027 aan de slag. De challenge loopt van 25 december 2026 t/m 5 januari 2027. Inschrijven is niet meer mogelijk.', linkTekst: '12-daagse challenge', linkHref: '/12-heilige-nachten-challenge' },
     ],
   },
   {

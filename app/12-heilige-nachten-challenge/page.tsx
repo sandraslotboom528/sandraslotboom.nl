@@ -6,14 +6,11 @@ export const metadata: Metadata = {
   description: 'Een 12-daagse challenge met zelfacupressuur, de wijsheid van de 5 elementen en jouw persoonlijke kompas voor 2027. Van 25 december 2026 t/m 5 januari 2027.',
 };
 
-const AANMELD_URL = 'https://laposta.nl/f/ss4xy1tyhgtf';
-
-function AanmeldKnop({ children }: { children: React.ReactNode }) {
+function InschrijvingGesloten() {
   return (
-    <a href={AANMELD_URL} target="_blank" rel="noopener noreferrer"
-      className="inline-block bg-primair text-wit font-bold px-8 py-3 rounded-full hover:opacity-90 transition-opacity reveal">
-      {children}
-    </a>
+    <p className="bg-primair/10 text-primair font-bold rounded-2xl px-6 py-4 reveal">
+      De challenge is begonnen. Inschrijven is niet meer mogelijk.
+    </p>
   );
 }
 
@@ -38,7 +35,7 @@ export default function HeiligeNachtenChallengePage() {
           Een 12-daagse challenge met zelfacupressuur, de wijsheid van de 5 elementen en jouw persoonlijke kompas
           voor 2027.
         </p>
-        <p className="font-bold text-primair mb-8 reveal">25 december 2026 t/m 5 januari 2027 | € 9,50</p>
+        <p className="font-bold text-primair mb-8 reveal">25 december 2026 t/m 5 januari 2027</p>
         <p className="text-tekst/80 leading-relaxed mb-6 reveal">
           Het einde van het jaar is vaak een periode waarin we vooral bezig zijn met alles wat nog moet. De
           feestdagen, afspraken, verplichtingen en ondertussen denken we alweer na over onze goede voornemens voor
@@ -61,7 +58,7 @@ export default function HeiligeNachtenChallengePage() {
           Twaalf dagen waarin je jezelf iedere dag een klein moment van aandacht gunt. Waarin je door middel van
           acupressuur, reflectie en praktische opdrachten ontdekt wat de verschillende elementen jou kunnen vertellen.
         </p>
-        <AanmeldKnop>Ja, ik doe mee voor € 9,50</AanmeldKnop>
+        <InschrijvingGesloten />
       </section>
 
       {/* De bijzondere energie */}
@@ -293,12 +290,8 @@ export default function HeiligeNachtenChallengePage() {
           <p><strong className="text-primair">Laatste nacht:</strong> 5 januari 2027</p>
           <p><strong className="text-primair">Tijdsinvestering:</strong> ongeveer 10 tot 15 minuten per dag</p>
           <p><strong className="text-primair">Waar:</strong> online, vanuit je eigen vertrouwde omgeving</p>
-          <p>
-            <strong className="text-primair">Investering:</strong> slechts € 9,50 voor de complete challenge, inclusief
-            alle dagelijkse mails en het digitale werkboek.
-          </p>
         </div>
-        <AanmeldKnop>Ik gun mezelf deze 12 bijzondere momenten</AanmeldKnop>
+        <InschrijvingGesloten />
       </section>
 
       {/* Je hoeft op 1 januari nog niet te bloeien */}
@@ -331,15 +324,13 @@ export default function HeiligeNachtenChallengePage() {
 
       {/* Afsluitende oproep */}
       <section className="max-w-3xl mx-auto px-6 py-16 text-center">
-        <h2 className="text-2xl font-bold text-primair mb-4 reveal">Reis je met mij mee?</h2>
         <p className="text-lg font-bold text-primair/90 leading-relaxed mb-4 reveal">
           12 heilige nachten – 5 elementen, 1 reis naar binnen
         </p>
         <p className="text-tekst/80 leading-relaxed mb-4 reveal">
           12 dagen · 12 acupressuurpunten · 12 persoonlijke woorden · 1 persoonlijk kompas voor 2027
         </p>
-        <p className="font-bold text-primair mb-8 reveal">Jouw investering: € 9,50</p>
-        <AanmeldKnop>Ja, ik doe mee aan de 12 heilige nachten</AanmeldKnop>
+        <InschrijvingGesloten />
       </section>
 
       <ScrollReveal
