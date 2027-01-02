@@ -316,15 +316,13 @@ export default function TrainingPage() {
             </p>
             {/* Actueel aanbod: prijs, aantal modules en Q&A-data hier bijwerken */}
             <div className="bg-achtergrond rounded-2xl p-8 mb-8 text-left reveal">
-              <h3 className="text-xl font-bold text-primair mb-4">Stap nu in voor €250,-</h3>
+              <h3 className="text-xl font-bold text-primair mb-4">Stap nu in voor €320,-</h3>
               <p className="text-tekst/80 leading-relaxed mb-4">
                 De eerste 7 modules staan voor je klaar, inclusief de module met de acupressuurpunten. Je kunt
                 dus meteen beginnen en ze in je eigen tempo doorlopen.
               </p>
               <p className="text-tekst/80 leading-relaxed mb-4">
-                De instapprijs van €250,- geldt nog t/m 1 januari 2027. Dan is de volgende module klaar en gaat de
-                prijs omhoog naar €320,-. Als je nu instapt, krijg je alle volgende modules erbij zonder extra te
-                betalen.
+                Als je nu instapt, krijg je alle volgende modules erbij zonder extra te betalen.
               </p>
               <p className="text-tekst/80 leading-relaxed mb-4">
                 Ook zijn er 2 Q&amp;A’s inbegrepen waarin je jouw vragen kunt stellen over de theorie en de
